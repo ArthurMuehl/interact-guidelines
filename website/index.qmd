@@ -5,22 +5,21 @@ title: "About"
 *this page could  replace "about"*
 
 The Methods Hub aims to provide social scientists with high-quality, open-access, and easy-to-use **computational resources** for **data collection**, **preprocessing**, **data analysis**, **data visualization**, **validation and evaluation**, **computational workflows**. A special focus of the Methods Hub is on resources that work on [digital behavioral data](https://www.gesis.org/en/institute/about-us/digital-behavioral-data).
-
-With this, we want to promote the use of computational methods in the social sciences, lower technical barriers, and build a community-driven space for the field. We also offer [interactive execution environments](#interactive-env) so everyone can try methods and tutorials with a single click. For contributors, we provide a platform where they can reach their community. Every published item on the Methods Hub gets a DOI, making the resources citable.
+By doing so we want to promote the use of computational methods in the social sciences, lower technical barriers, and build a community-driven space for the field. We also offer [interactive execution environments](#interactive-env) so everyone can try out methods and learn from tutorials in their browser. For contributors, we provide a platform where they can reach their community. Every published item on the Methods Hub gets a DOI, making the resources citable.
 
 ## Our Mission
 
-- We collect high-quality, open-access computational methods.
-- We promote the use of computational methods in social science by lowering technical barriers.
-- We are building a community-driven hub of methods—by researchers, for researchers.
-- We curate tools that support reproducible workflows.
-- We provide visibility for your methods—consider submitting!
-- We offer interactive execution environments so everyone can try the methods with the click of a button.
+- Collecting high-quality, open-access computational methods.
+- Promoting the use of computational methods in social science by lowering technical barriers.
+- Building a community-driven hub of methods—by researchers, for researchers.
+- Curating tools that support reproducible workflows.
+- Providing visibility for your methods—consider submitting!
+- Offering interactive virtual environments
 
 
 ## Two types of content provided by the Methods Hub
 
-A **method** on the Methods Hub is a computational procedure that can be employed to address social science problems. It is published in a code repository, encompassing scripts, packages, libraries, or notebooks, and follows our guidelines – most importantly, being reusable, free, and open source software (FOSS). For example, you can submit an R package for preprocessing social media data. For details on how to prepare a method, see the [Method Template](https://methodshub.gesis.org/).
+A **method** on the Methods Hub is a computational procedure that can be employed to address social science problems. It is published in a code repository, encompassing scripts, packages, libraries, or notebooks, and we ensure it follows our guidelines – being reusable, free, and open source software (FOSS). You may, for example, submit an R package for preprocessing social media data. For details on how to prepare a method, see the [Method Template](https://methodshub.gesis.org/).
 
 Browse our methods: [Link](https://methodshub.gesis.org/)
 
@@ -35,7 +34,7 @@ Browse our tutorials: [Link](https://methodshub.gesis.org/)
 The Methods Hub is a curated collection of open computational methods and tutorials for the social sciences, from collecting and preprocessing data to analysis, visualization, and validation. Every resource is free, openly licensed, and reviewed before it is published.
 
 - **Find what you need.** Browse methods and tutorials by research task, for example, preprocessing text, analyzing social media data, or validating a measurement.
-- **Try it without any setup.** Run the code directly in your browser in an interactive environment. You don't need to install anything, so you can explore a method before you commit to it. Use the button 'try out'!
+- **Try it without any setup.** Run the code directly in your browser in a virtual environment. You don't need to install anything, so you can explore a method before you commit to it. Use the button 'try out'!
 - **Learn step by step.** Tutorials walk you through concrete research tasks with working code, which makes them useful whether you're new to computational methods or extending your skills.
 - **Adapt and cite.** Take the code into your own project and cite the resource via its DOI.
 
@@ -43,9 +42,9 @@ The Methods Hub is a curated collection of open computational methods and tutori
 
 ## You want to contribute to the Methods Hub? 
 
-Publishing on the Methods Hub makes your work visible to the computational social science community and easy for researchers to find, run, and adapt.
+Publishing on the Methods Hub makes your work visible to the computational social science community and easy for researchers to find, run, and adapt to their own needs.
 
-- **Reach new users.** Readers can try your method directly in an interactive environment, which lowers the barrier for researchers who are new to computational methods.
+- **Reach new users.** Readers can try your method directly in a virtual environment in their browser, which lowers the barrier for researchers who are new to computational methods.
 - **Get credit.** Everything published on the Methods Hub receives a DOI, so the time you invest in documenting and sharing your code counts as a citable scholarly contribution.
 - **Strengthen open science.** Your work becomes part of a curated collection that supports transparent and reproducible research.
 
@@ -74,15 +73,15 @@ The Methods Hub is built by and for the computational social science community. 
 
 Everyone can be part of this. **Users** build on existing contributions, adapt them to new contexts, and often go on to share their own work. **Lecturers** can turn their teaching materials into tutorials, including tutorials on other people's methods. **Stakeholders** help by spreading the word and encouraging colleagues, students, and authors to share their methods openly. **Contributors** keep the collection growing and reach their target audience.
 
-### Interactive environments {#interactive-env}
+### Virtual environments {#interactive-env}
 
-Many methods and tutorials on the Methods Hub come with an **interactive environment**: a ready-to-use computing session that opens directly in your browser. There is no software to install, no packages to set up, and no data to download. With one click, you can run the code, change parameters, and see right away how your changes affect the results.
+Many methods and tutorials on the Methods Hub come with an **virtual environment**: a ready-to-use computing session that opens directly in your browser. There is no software to install, no packages to set up, and no data to download. With one click, you can run the code, change parameters, test the code with your own data and see right away how your changes affect the results.
 
 **For users**, this means you can try a method before you invest time in it. If you're new to programming, you can explore working code step by step, safely and without breaking anything. If you're an experienced user, you can quickly check whether a method fits your own research question, then take the code into your own project.
 
-**For contributors**, interactive environments make your work far more accessible, because people can try it within seconds instead of setting it up first. It also encourages you to create reproducible workflows. 
+**For contributors**, virtual environments make your work far more accessible, because people can try it within seconds instead of setting it up first. It also encourages you to create reproducible workflows. 
 
-**For lecturers and other multipliers**, interactive environments remove the most common hurdle in teaching computational methods: installation. Students and workshop participants all start from the same working setup, regardless of their operating system or prior experience, so session time goes into learning methods rather than fixing software issues.
+**For lecturers and other multipliers**, virtual environments remove the most common hurdle in teaching computational methods: installation. Students and workshop participants all start from the same working setup, regardless of their operating system or prior experience, so session time goes into learning methods rather than fixing software issues.
 
 
 ### Taxonomy {#taxonomy}
