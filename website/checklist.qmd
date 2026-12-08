@@ -74,6 +74,11 @@ The people using your method or tutorial will often be less familiar with it tha
 - [ ] Use only relative paths.
 - [ ] If an API key is unavoidable, explain how to obtain one and offer a fallback, such as cached outputs.
 
+**Readers can make meaningful changes**
+
+- [ ] to be added
+- [ ] to be added
+
 
 ## 4. Your submission runs in virtual environments!
 
