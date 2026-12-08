@@ -57,15 +57,15 @@ The people using your method or tutorial will often be less familiar with it tha
 - [ ] Longer code is structured into modules or clearly separated sections.
 - [ ] Text and comments are proofread for spelling, grammar, and clarity.
 - [ ] Define technical terms the first time you use them to make clear that concepts are understood beyond disciplines.
-- [ ] Clearly mark the parts readers need to change for their own data.
+- [ ] Clearly mark the parts readers need to change to work with their own data.
 - [ ] Point to further reading, related methods, or other Methods Hub submissions.
 - [ ] Make figures accessible: descriptive titles, alt text, and accessible color palettes.
 - [ ] Be open about the limitations: when should the method not be used? What are common pitfalls, validity concerns, or sources of bias?
 
 
-**Readers can run it in our interactive environments**
+**Readers can run it in our virtual environments**
 
-- [ ] Your submission runs in an interactive environment. Check it in the [Interactive Test Area](https://methodshub.gesis.org/submit/test-area).
+- [ ] Your submission runs in an virtual environment. Check it in the [Virtual Test Area](https://methodshub.gesis.org/submit/test-area).
 - [ ] Set random seeds wherever randomness is involved.
 - [ ] Report software and package versions (e.g., `sessionInfo()` in R or `pip freeze` in Python).
 - [ ] Include small example data or use openly available data to showcase your Method or Tutorial.
@@ -75,11 +75,9 @@ The people using your method or tutorial will often be less familiar with it tha
 - [ ] If an API key is unavoidable, explain how to obtain one and offer a fallback, such as cached outputs.
 
 
-## 4. Your submission runs in interactive environments!
+## 4. Your submission runs in virtual environments!
 
-Use our [Interactive Test Area](https://methodshub.gesis.org/submit/test-area) to check whether your resource works in the different interactive environments on our platform.
-
-ADD: what if method/ tutorial is not meant to be interactive ...
+Use our [Virtual Test Area](https://methodshub.gesis.org/submit/test-area) to check whether your resource works in the different virtual environments on our platform.
 
 ## 5. You are registered on the Methods Hub! 
 
